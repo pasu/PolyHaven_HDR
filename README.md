@@ -55,4 +55,4 @@ This project is only a downloader for the resources - we do not have the copyrig
 This tool is for personal use. Please be respectful to Poly Haven's servers:
 - Don't abuse the API
 - Consider supporting Poly Haven if you use their resources commercially
-- Support their [contributions](https://polyhaven.com/about-contact)
+- Support PolyHaven [contributions](https://polyhaven.com/about-contact)
